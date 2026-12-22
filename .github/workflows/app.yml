@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: app
+  cancel-in-progress: true
 jobs:
   app:
     runs-on: macos-15
