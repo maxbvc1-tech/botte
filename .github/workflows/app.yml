@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   app:
     runs-on: macos-15
@@ -57,3 +57,16 @@ jobs:
         if: failure()
         run: |
           { echo '### Erreurs à copier dans Claude'; echo '```'; grep -E 'error:' journal.txt | sort -u | head -30; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Déposer le résultat dans la branche resultat
+        if: always()
+        run: |
+          mkdir -p sortie
+          for f in Botte.ipa ecran.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
+          echo "${{ github.sha }} ${{ job.status }}" > sortie/etat.txt
+          cd sortie
+          git init -q -b resultat
+          git config user.name "Fabrication"
+          git config user.email "fabrication@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Resultat"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" resultat
