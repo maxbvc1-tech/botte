@@ -37,20 +37,34 @@ jobs:
         working-directory: projet
         continue-on-error: true
         run: |
-          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGNING_ALLOWED=NO build > /dev/null
+          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build > /dev/null
           ID=$(xcrun simctl list devices available | grep -E 'iPhone 1[5-9]' | head -1 | grep -oE '[0-9A-F-]{36}')
           xcrun simctl boot "$ID"
           xcrun simctl bootstatus "$ID"
           xcrun simctl install "$ID" s/Build/Products/Debug-iphonesimulator/Botte.app
           xcrun simctl launch "$ID" ca.maxbvc.botte
-          sleep 15
+          sleep 12
           xcrun simctl io "$ID" screenshot ../ecran.png
+          xcrun simctl terminate "$ID" ca.maxbvc.botte
+          D="$(xcrun simctl get_app_container "$ID" ca.maxbvc.botte data)/Library/Application Support"
+          mkdir -p "$D"
+          python3 - "$D" <<'P'
+          import json, sys, time, datetime
+          d = lambda n: (datetime.date.today() - datetime.timedelta(n)).isoformat()
+          def act(i, n, k, nom, z): return dict(id=i, d=d(n), start=int(time.time() * 1000) - n * 86400000, name=nom, type=k, k=k, min=sum(z), km=20 if k == "velo" else 0, el=150 if k == "velo" else 0, hr=120, max=160, sets=18, reps=160, z=z, src="courbe")
+          faits = dict(days={d(n): 7000 + n * 300 for n in range(6)}, acts=[act(1, 2, "velo", "Exemple velo", [5, 10, 25, 15, 5, 0]), act(2, 0, "force", "Exemple muscu", [8, 16, 14, 8, 2, 0])], zones=[95, 114, 133, 152, 171], last=d(0), when=int(time.time() * 1000))
+          for k, v in dict(garmin=faits, cle="essai").items(): open(sys.argv[1] + "/" + k + ".json", "w").write(json.dumps(dict(v=v, rev=1)))
+          P
+          xcrun simctl launch "$ID" ca.maxbvc.botte
+          sleep 12
+          xcrun simctl io "$ID" screenshot ../jeu.png
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: Verification
           path: |
             ecran.png
+            jeu.png
             journal.txt
           if-no-files-found: ignore
       - name: Résumer les erreurs
@@ -61,7 +75,7 @@ jobs:
         if: always()
         run: |
           mkdir -p sortie
-          for f in Botte.ipa ecran.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
+          for f in Botte.ipa ecran.png jeu.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
           echo "${{ github.sha }} ${{ job.status }}" > sortie/etat.txt
           cd sortie
           git init -q -b resultat
