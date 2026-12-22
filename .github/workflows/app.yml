@@ -1,0 +1,59 @@
+name: Fabriquer l'app
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  app:
+    runs-on: macos-15
+    timeout-minutes: 25
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer
+        run: |
+          test -f app.zip || { echo "Dépose app.zip dans le dépôt, puis relance." >> "$GITHUB_STEP_SUMMARY"; exit 1; }
+          unzip -q app.zip -d projet
+          brew install xcodegen
+          cd projet && xcodegen generate
+      - name: Compiler pour iPhone
+        working-directory: projet
+        run: |
+          set -o pipefail
+          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath b CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../journal.txt
+          mkdir Payload
+          cp -R b/Build/Products/Release-iphoneos/Botte.app Payload/
+          zip -qry ../Botte.ipa Payload
+          echo "L'app est prête : télécharge Botte, plus bas." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Botte
+          path: Botte.ipa
+      - name: Ouvrir l'app dans un iPhone simulé
+        working-directory: projet
+        continue-on-error: true
+        run: |
+          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGNING_ALLOWED=NO build > /dev/null
+          ID=$(xcrun simctl list devices available | grep -E 'iPhone 1[5-9]' | head -1 | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$ID"
+          xcrun simctl bootstatus "$ID"
+          xcrun simctl install "$ID" s/Build/Products/Debug-iphonesimulator/Botte.app
+          xcrun simctl launch "$ID" ca.maxbvc.botte
+          sleep 15
+          xcrun simctl io "$ID" screenshot ../ecran.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Verification
+          path: |
+            ecran.png
+            journal.txt
+          if-no-files-found: ignore
+      - name: Résumer les erreurs
+        if: failure()
+        run: |
+          { echo '### Erreurs à copier dans Claude'; echo '```'; grep -E 'error:' journal.txt | sort -u | head -30; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
