@@ -3,13 +3,74 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      mac:
+        description: Refaire aussi l'app complète (Mac, 12 minutes)
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
   group: app
   cancel-in-progress: true
+# Deux étapes. Le jeu (à chaque version) : Linux, environ 3 minutes, essais dans le moteur de Safari, puis mise en ligne.
+# L'app complète (rare) : Mac, seulement si App/ ou project.yml a changé, ou à la demande. Une minute de Mac compte pour 10.
 jobs:
+  jeu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      natif: ${{ steps.natif.outputs.change }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer
+        run: |
+          unzip -q app.zip -d projet
+          cd projet
+          sed -i 's/__VERSION__/${{ github.run_number }}/' jeu/index.html jeu/version.json
+          python3 publier.py paquet jeu ${{ github.run_number }} ../jeu.json
+      - name: La partie Swift a-t-elle changé?
+        id: natif
+        run: |
+          a=$(cd projet && find App project.yml -type f | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum | cut -c1-16)
+          git fetch -q --depth 1 origin resultat && b=$(git show FETCH_HEAD:natif.txt 2>/dev/null || true)
+          echo "$a" > natif.txt
+          if [ "$a" = "$b" ] && [ "${{ inputs.mac }}" != "true" ]; then echo "change=non" >> "$GITHUB_OUTPUT"; else echo "change=oui" >> "$GITHUB_OUTPUT"; fi
+      - name: Essayer le jeu dans le moteur de Safari
+        run: |
+          set -o pipefail
+          pip install --quiet --break-system-packages playwright
+          python3 -m playwright install --with-deps webkit > /dev/null
+          cd projet
+          python3 essais_web.py ${{ github.run_number }} webkit 2>&1 | tee ../essais.txt
+      - name: Mettre le jeu en ligne pour l'app
+        env:
+          CF_JETON: ${{ secrets.CF_JETON }}
+        run: |
+          set -o pipefail
+          if [ -z "$CF_JETON" ]; then echo "Secret CF_JETON absent : rien n'est publié." | tee publication.txt; exit 0; fi
+          python3 projet/publier.py envoi jeu.json 2>&1 | tee publication.txt
+      - name: Déposer le résultat dans la branche resultat
+        if: always()
+        run: |
+          git fetch -q --depth 1 origin resultat && git worktree add -q sortie FETCH_HEAD || git worktree add -q --detach sortie
+          cd sortie
+          rm -f essais.txt publication.txt
+          for f in essais.txt publication.txt; do if [ -f "../$f" ]; then cp "../$f" .; fi; done
+          for f in ecran.png jeu.png retour.png; do if [ -f "../projet/$f" ]; then cp "../projet/$f" .; fi; done
+          echo "${{ github.sha }} ${{ job.status }}" > etat.txt
+          git config user.name "Fabrication"
+          git config user.email "fabrication@users.noreply.github.com"
+          git checkout -q --orphan neuf
+          git add -A
+          git commit -q -m "Resultat"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" neuf:resultat
   app:
+    needs: jeu
+    if: needs.jeu.outputs.natif == 'oui'
     runs-on: macos-15
     timeout-minutes: 30
     defaults:
@@ -39,23 +100,20 @@ jobs:
           set -o pipefail
           xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build 2>&1 | tee -a ../journal.txt > /dev/null
           python3 essais.py ${{ github.run_number }} 2>&1 | tee ../essais.txt
-      - name: Mettre le jeu en ligne pour l'app
-        env:
-          CF_JETON: ${{ secrets.CF_JETON }}
-        run: |
-          set -o pipefail
-          if [ -z "$CF_JETON" ]; then echo "Secret CF_JETON absent : rien n'est publié." | tee publication.txt; exit 0; fi
-          python3 projet/publier.py envoi jeu.json 2>&1 | tee publication.txt
-      - name: Déposer le résultat dans la branche resultat
+      - name: Déposer l'app dans la branche resultat
         if: always()
         run: |
-          mkdir -p sortie
-          for f in Botte.ipa ecran.png jeu.png maj.png retour.png journal.txt essais.txt publication.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
-          echo "${{ github.sha }} ${{ job.status }}" > sortie/etat.txt
+          (cd projet && find App project.yml -type f | LC_ALL=C sort | tr '\n' '\0' | xargs -0 shasum -a 256 | shasum -a 256 | cut -c1-16) > natif.txt
+          git fetch -q --depth 1 origin resultat
+          git worktree add -q sortie FETCH_HEAD
+          for f in ecran.png jeu.png maj.png retour.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
+          if [ -f essais.txt ]; then cp essais.txt sortie/essais-app.txt; fi
+          if [ "${{ job.status }}" = "success" ]; then cp Botte.ipa natif.txt sortie/; fi
+          echo "${{ github.sha }} ${{ job.status }}" > sortie/etat-app.txt
           cd sortie
-          git init -q -b resultat
           git config user.name "Fabrication"
           git config user.email "fabrication@users.noreply.github.com"
+          git checkout -q --orphan neuf
           git add -A
           git commit -q -m "Resultat"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" resultat
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" neuf:resultat
