@@ -85,7 +85,9 @@ jobs:
           cd projet
           sed -i '' 's/__VERSION__/${{ github.run_number }}/' jeu/index.html jeu/version.json
           python3 publier.py paquet jeu ${{ github.run_number }} ../jeu.json
-          brew install xcodegen
+          # Téléchargement direct : beaucoup plus rapide que brew sur les Mac Intel.
+          curl -fsSL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="$(dirname "$(find /tmp/xg -path '*bin/xcodegen' | head -1)"):$PATH" || true
+          command -v xcodegen || brew install xcodegen
           xcodegen generate
       - name: Compiler pour iPhone
         working-directory: projet
@@ -109,6 +111,7 @@ jobs:
           git worktree add -q sortie FETCH_HEAD
           for f in ecran.png jeu.png maj.png retour.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
           if [ -f essais.txt ]; then cp essais.txt sortie/essais-app.txt; fi
+          if [ -f Botte.ipa ]; then cp Botte.ipa sortie/Botte-essai.ipa; fi
           if [ "${{ job.status }}" = "success" ]; then cp Botte.ipa natif.txt sortie/; fi
           echo "${{ github.sha }} ${{ job.status }}" > sortie/etat-app.txt
           cd sortie
