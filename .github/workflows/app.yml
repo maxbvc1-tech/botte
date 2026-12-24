@@ -1,26 +1,19 @@
-name: Fabriquer l'app
+name: Publier le jeu
 on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      mac:
-        description: Refaire aussi l'app complète (Mac, 12 minutes)
-        type: boolean
-        default: false
 permissions:
   contents: write
 concurrency:
   group: app
   cancel-in-progress: true
-# Deux étapes. Le jeu (à chaque version) : Linux, environ 3 minutes, essais dans le moteur de Safari, puis mise en ligne.
-# L'app complète (rare) : Mac, seulement si App/ ou project.yml a changé, ou à la demande. Une minute de Mac compte pour 10.
+# Le jeu (à chaque version) : Linux, environ 5 minutes, essais dans le moteur de Safari, puis mise en ligne.
+# L'app complète (rare) est dans mac.yml et mac-essai.yml.
 jobs:
   jeu:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    outputs:
-      natif: ${{ steps.natif.outputs.change }}
     defaults:
       run:
         shell: bash
@@ -32,13 +25,6 @@ jobs:
           cd projet
           sed -i 's/__VERSION__/${{ github.run_number }}/' jeu/index.html jeu/version.json
           python3 publier.py paquet jeu ${{ github.run_number }} ../jeu.json
-      - name: La partie Swift a-t-elle changé?
-        id: natif
-        run: |
-          a=$(cd projet && find App project.yml -type f | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum | cut -c1-16)
-          git fetch -q --depth 1 origin resultat && b=$(git show FETCH_HEAD:natif.txt 2>/dev/null || true)
-          echo "$a" > natif.txt
-          if [ "$a" = "$b" ] && [ "${{ inputs.mac }}" != "true" ]; then echo "change=non" >> "$GITHUB_OUTPUT"; else echo "change=oui" >> "$GITHUB_OUTPUT"; fi
       - name: Essayer le jeu dans le moteur de Safari
         run: |
           set -o pipefail
@@ -62,59 +48,6 @@ jobs:
           for f in essais.txt publication.txt; do if [ -f "../$f" ]; then cp "../$f" .; fi; done
           for f in ecran.png jeu.png retour.png; do if [ -f "../projet/$f" ]; then cp "../projet/$f" .; fi; done
           echo "${{ github.sha }} ${{ job.status }}" > etat.txt
-          git config user.name "Fabrication"
-          git config user.email "fabrication@users.noreply.github.com"
-          git checkout -q --orphan neuf
-          git add -A
-          git commit -q -m "Resultat"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" neuf:resultat
-  app:
-    needs: jeu
-    if: needs.jeu.outputs.natif == 'oui'
-    # Mac Intel : les Mac plus récents (macos-15) manquent souvent chez GitHub, alors le travail était annulé après 15 minutes.
-    runs-on: macos-15-intel
-    timeout-minutes: 60
-    defaults:
-      run:
-        shell: bash
-    steps:
-      - uses: actions/checkout@v4
-      - name: Préparer
-        run: |
-          unzip -q app.zip -d projet
-          cd projet
-          sed -i '' 's/__VERSION__/${{ github.run_number }}/' jeu/index.html jeu/version.json
-          python3 publier.py paquet jeu ${{ github.run_number }} ../jeu.json
-          # Téléchargement direct : beaucoup plus rapide que brew sur les Mac Intel.
-          curl -fsSL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="$(dirname "$(find /tmp/xg -path '*bin/xcodegen' | head -1)"):$PATH" || true
-          command -v xcodegen || brew install xcodegen
-          xcodegen generate
-      - name: Compiler pour iPhone
-        working-directory: projet
-        run: |
-          set -o pipefail
-          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath b CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=${{ github.run_number }} build 2>&1 | tee ../journal.txt
-          mkdir Payload
-          cp -R b/Build/Products/Release-iphoneos/Botte.app Payload/
-          zip -qry ../Botte.ipa Payload
-      - name: Essayer l'app et ses mises à jour dans un iPhone simulé
-        working-directory: projet
-        run: |
-          set -o pipefail
-          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build 2>&1 | tee -a ../journal.txt > /dev/null
-          python3 essais.py ${{ github.run_number }} 2>&1 | tee ../essais.txt
-      - name: Déposer l'app dans la branche resultat
-        if: always()
-        run: |
-          (cd projet && find App project.yml -type f | LC_ALL=C sort | tr '\n' '\0' | xargs -0 shasum -a 256 | shasum -a 256 | cut -c1-16) > natif.txt
-          git fetch -q --depth 1 origin resultat
-          git worktree add -q sortie FETCH_HEAD
-          for f in ecran.png jeu.png maj.png retour.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
-          if [ -f essais.txt ]; then cp essais.txt sortie/essais-app.txt; fi
-          if [ -f Botte.ipa ]; then cp Botte.ipa sortie/Botte-essai.ipa; fi
-          if [ "${{ job.status }}" = "success" ]; then cp Botte.ipa natif.txt sortie/; fi
-          echo "${{ github.sha }} ${{ job.status }}" > sortie/etat-app.txt
-          cd sortie
           git config user.name "Fabrication"
           git config user.email "fabrication@users.noreply.github.com"
           git checkout -q --orphan neuf
