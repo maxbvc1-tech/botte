@@ -71,8 +71,9 @@ jobs:
   app:
     needs: jeu
     if: needs.jeu.outputs.natif == 'oui'
-    runs-on: macos-15
-    timeout-minutes: 30
+    # Mac Intel : les Mac plus récents (macos-15) manquent souvent chez GitHub, alors le travail était annulé après 15 minutes.
+    runs-on: macos-15-intel
+    timeout-minutes: 60
     defaults:
       run:
         shell: bash
