@@ -1,0 +1,92 @@
+name: Un essai sur Mac
+# Demande l'app à trois sortes de Mac gratuits en même temps. Le premier libre la fabrique, les autres s'arrêtent.
+on:
+  workflow_call:
+permissions:
+  contents: write
+jobs:
+  verif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      change: ${{ steps.v.outputs.change }}
+      a: ${{ steps.v.outputs.a }}
+      n: ${{ steps.v.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: La partie Swift a-t-elle changé?
+        id: v
+        run: |
+          unzip -q app.zip -d projet
+          a=$(cd projet && find App project.yml -type f | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum | cut -c1-16)
+          git fetch -q --depth 1 origin resultat
+          b=$(git show FETCH_HEAD:natif.txt 2>/dev/null || true)
+          n=$(git show FETCH_HEAD:publication.txt | grep -o '[0-9][0-9]*' | head -1)
+          echo "a=$a" >> "$GITHUB_OUTPUT"
+          echo "n=${n:-44}" >> "$GITHUB_OUTPUT"
+          if [ "$a" = "$b" ]; then echo "change=non" >> "$GITHUB_OUTPUT"; else echo "change=oui" >> "$GITHUB_OUTPUT"; fi
+  mac:
+    needs: verif
+    if: needs.verif.outputs.change == 'oui'
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-15-intel, macos-26-intel, macos-15]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Un autre Mac l'a-t-il déjà fabriquée?
+        id: deja
+        run: |
+          git fetch -q --depth 1 origin resultat
+          if [ "$(git show FETCH_HEAD:natif.txt 2>/dev/null)" = "${{ needs.verif.outputs.a }}" ]; then echo "oui=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Préparer
+        if: steps.deja.outputs.oui != '1'
+        run: |
+          unzip -q app.zip -d projet
+          cd projet
+          sed -i '' 's/__VERSION__/${{ needs.verif.outputs.n }}/' jeu/index.html jeu/version.json
+          python3 publier.py paquet jeu ${{ needs.verif.outputs.n }} ../jeu.json
+          # Téléchargement direct : beaucoup plus rapide que brew sur les Mac Intel.
+          curl -fsSL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="$(dirname "$(find /tmp/xg -path '*bin/xcodegen' | head -1)"):$PATH" || true
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Compiler pour iPhone
+        if: steps.deja.outputs.oui != '1'
+        working-directory: projet
+        run: |
+          set -o pipefail
+          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath b CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=${{ needs.verif.outputs.n }} build 2>&1 | tee ../journal.txt
+          mkdir Payload
+          cp -R b/Build/Products/Release-iphoneos/Botte.app Payload/
+          zip -qry ../Botte.ipa Payload
+      - name: Essayer l'app et ses mises à jour dans un iPhone simulé
+        if: steps.deja.outputs.oui != '1'
+        working-directory: projet
+        run: |
+          set -o pipefail
+          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build 2>&1 | tee -a ../journal.txt > /dev/null
+          python3 essais.py ${{ needs.verif.outputs.n }} 2>&1 | tee ../essais.txt
+      - name: Déposer l'app dans la branche resultat
+        if: always() && steps.deja.outputs.oui != '1'
+        run: |
+          (cd projet && find App project.yml -type f | LC_ALL=C sort | tr '\n' '\0' | xargs -0 shasum -a 256 | shasum -a 256 | cut -c1-16) > natif.txt
+          git fetch -q --depth 1 origin resultat
+          if [ "${{ job.status }}" != "success" ] && [ "$(git show FETCH_HEAD:natif.txt 2>/dev/null)" = "$(cat natif.txt)" ]; then exit 0; fi
+          git worktree add -q sortie FETCH_HEAD
+          for f in ecran.png jeu.png maj.png retour.png journal.txt; do if [ -f "$f" ]; then cp "$f" sortie/; fi; done
+          if [ -f essais.txt ]; then cp essais.txt sortie/essais-app.txt; fi
+          if [ -f Botte.ipa ]; then cp Botte.ipa sortie/Botte-essai.ipa; fi
+          if [ "${{ job.status }}" = "success" ]; then cp Botte.ipa natif.txt sortie/; fi
+          echo "${{ github.sha }} ${{ job.status }} ${{ matrix.mac }}" > sortie/etat-app.txt
+          cd sortie
+          git config user.name "Fabrication"
+          git config user.email "fabrication@users.noreply.github.com"
+          git checkout -q --orphan neuf
+          git add -A
+          git commit -q -m "Resultat"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" neuf:resultat
