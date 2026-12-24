@@ -1,0 +1,32 @@
+name: Fabriquer l'app
+# Seulement quand la partie iPhone (App/ ou project.yml) a changé. GitHub manque parfois de Mac et annule après 15 minutes d'attente :
+# on redemande donc jusqu'à 5 fois. Une nouvelle version du jeu n'annule pas la fabrication en cours.
+on:
+  push:
+    branches: [main]
+    paths: [app.zip, .github/workflows/mac.yml, .github/workflows/mac-essai.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mac
+  cancel-in-progress: false
+jobs:
+  essai1:
+    uses: ./.github/workflows/mac-essai.yml
+  essai2:
+    needs: essai1
+    if: always()
+    uses: ./.github/workflows/mac-essai.yml
+  essai3:
+    needs: essai2
+    if: always()
+    uses: ./.github/workflows/mac-essai.yml
+  essai4:
+    needs: essai3
+    if: always()
+    uses: ./.github/workflows/mac-essai.yml
+  essai5:
+    needs: essai4
+    if: always()
+    uses: ./.github/workflows/mac-essai.yml
