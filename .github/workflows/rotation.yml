@@ -1,0 +1,39 @@
+name: Essai de la rotation
+# À la demande : l'app dans un iPhone simulé, tournée en plein combat. Images dans la branche « rotation ».
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rotation:
+    runs-on: macos-26-intel
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer
+        run: |
+          unzip -q app.zip -d projet
+          cd projet
+          sed -i '' 's/__VERSION__/900/' jeu/index.html jeu/version.json
+          curl -fsSL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="$(dirname "$(find /tmp/xg -path '*bin/xcodegen' | head -1)"):$PATH" || true
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Essayer
+        working-directory: projet
+        run: |
+          set -o pipefail
+          xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath s CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build > ../journal.txt 2>&1
+          python3 essais.py 900 rotation 2>&1 | tee ../rotation.txt
+      - name: Déposer les images
+        if: always()
+        run: |
+          mkdir sortie && cp rot*.png rotation.txt sortie/ || true
+          tail -5 journal.txt > sortie/journal.txt || true
+          cd sortie && git init -q -b rotation
+          git config user.name "Fabrication"
+          git config user.email "fabrication@users.noreply.github.com"
+          git add -A && git commit -q -m "Rotation"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" rotation
