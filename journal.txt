@@ -1,0 +1,5 @@
+    cd /Users/runner/work/botte/botte/projet
+    /usr/bin/touch -c /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app
+
+** BUILD SUCCEEDED **
+

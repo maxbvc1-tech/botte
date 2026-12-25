@@ -1,0 +1,6 @@
+INFO   première ouverture : 114 s
+OK     l'app s'ouvre (bonne 900, écartées None)
+quart de tour : envoyé
+quart de tour : envoyé
+quart de tour : envoyé
+sens choisi : auto
