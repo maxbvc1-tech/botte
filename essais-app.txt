@@ -1,0 +1,7 @@
+INFO   première ouverture : 59 s
+OK     l'app s'ouvre (bonne 49, écartées None)
+quart de tour : envoyé
+sens choisi : None
+OK     une mise à jour s'installe toute seule (bonne 1049, écartées None)
+OK     une mise à jour brisée est écartée (bonne 1049, écartées [2049])
+OK     la partie est toujours là (bonne 1049, écartées [2049])

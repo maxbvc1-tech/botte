@@ -1,0 +1,28 @@
+OK     l'app s'ouvre
+OK     la partie se charge
+OK     le sport s'affiche à l'ouverture
+OK     chaque récompense s'explique quand on la touche
+OK     le planificateur propose, suit et se modifie
+OK     un build se monte avec les panoplies de la tranche
+OK     tous les écrans s'affichent (37 onglets)
+OK     la partie s'enregistre
+OK     les portraits s'affichent
+INFO   portraits prêts après 1.7 s
+INFO   portraits : blob: | affichage en ms : {"monde ":13.9,"heros fiche":10.1,"heros sorts":22.8,"heros equip":5,"forge cat":6.5}
+INFO   combat : 0 s, tour [0, '']
+INFO   combat : 11 s, tour [1, '']
+INFO   combat : 21 s, tour [1, '']
+INFO   combat : 31 s, tour [2, '']
+INFO   combat : 44 s, tour [2, '']
+INFO   combat : 62 s, tour [2, '']
+INFO   combat : 74 s, tour [2, '']
+INFO   combat : 85 s, tour [3, '']
+INFO   combat : 97 s, tour [3, 'perdu']
+OK     un combat se joue jusqu'au bout
+OK     un combat interrompu reprend
+OK     la fiche d'un sort ne cache aucun ennemi
+OK     les pages du combat tiennent en deux colonnes
+OK     les énigmes tiennent à l'horizontale
+OK     le butin défile à côté des héros et des boutons
+OK     on refait le donjon ou on monte d'une difficulté
+OK     « Entrer » et tous les onglets restent à l'écran
