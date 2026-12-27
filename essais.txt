@@ -1,0 +1,34 @@
+OK     l'app s'ouvre
+OK     la partie se charge
+OK     le sport s'affiche à l'ouverture
+OK     chaque récompense s'explique quand on la touche
+OK     le planificateur propose, suit et se modifie
+OK     un build se monte avec les panoplies de la tranche
+OK     tous les écrans s'affichent (37 onglets)
+OK     la partie s'enregistre
+OK     les portraits s'affichent
+INFO   portraits : blob: | affichage en ms : {"monde ":22,"heros fiche":14.9,"heros sorts":27.4,"heros equip":6.9,"forge cat":11.1}
+INFO   combat : 0 s, tour [0, '']
+INFO   combat : 19 s, tour [1, '']
+INFO   combat : 37 s, tour [1, '']
+INFO   combat : 57 s, tour [2, '']
+INFO   combat : 87 s, tour [2, '']
+INFO   combat : 112 s, tour [2, '']
+INFO   combat : 132 s, tour [3, '']
+INFO   combat : 148 s, tour [3, '']
+INFO   combat : 160 s, tour [4, '']
+OK     un combat se joue jusqu'au bout
+OK     un combat interrompu reprend
+OK     la fiche d'un sort ne cache aucun ennemi
+OK     les pages du combat tiennent en deux colonnes
+OK     les énigmes tiennent à l'horizontale
+OK     le butin défile à côté des héros et des boutons
+OK     on refait le donjon ou on monte d'une difficulté
+OK     « Entrer » et tous les onglets restent à l'écran
+OK     la Carte montre la région et la prochaine séance
+OK     les trois chasses se choisissent et se lancent
+OK     le sac se range sans toucher à ce qui sert
+OK     le feu de camp, la nuit et les genres de séance
+OK     les deux portes, tes chances et les hauts faits
+OK     un héros avance juste assez, puis frappe
+OK     la copie part, et se retrouve avec la clé Garmin

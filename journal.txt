@@ -1,0 +1,1047 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath b CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=49 build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    CURRENT_PROJECT_VERSION = 49
+    SDKROOT = iphoneos26.5
+
+2026-12-24 23:36:55.349 xcodebuild[1618:9699] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Botte' in project 'Botte' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/botte/botte/projet/App/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: e968a17c6799876ab53066708d00cd53
+Build description path: /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/XCBuildData/e968a17c6799876ab53066708d00cd53.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/botte/botte/projet/b/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/botte/botte/projet/b/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/b/Build/Products
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/b/Build/Products
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte-91d79d552b4ec94500bb4b792a6d9206-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte-91d79d552b4ec94500bb4b792a6d9206-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftConstValuesFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.LinkFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyStaticMetadataFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyMetadataFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-project-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-own-target-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-generated-files.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-target-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-non-framework-target-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /bin/mkdir -p /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app
+
+MkDir /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /bin/mkdir -p /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned
+
+MkDir /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/unthinned (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /bin/mkdir -p /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/unthinned
+
+GenerateAssetSymbols /Users/runner/work/botte/botte/projet/App/Assets.xcassets (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/botte/botte/projet/App/Assets.xcassets --compile /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.4 --platform iphoneos --bundle-identifier ca.maxbvc.botte --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/jeu /Users/runner/work/botte/botte/projet/jeu (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/botte/botte/projet/jeu /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app /Users/runner/work/botte/botte/projet/App/Assets.xcassets (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/botte/botte/projet/App/Assets.xcassets --compile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.4 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Botte normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -O -whole-module-optimization @/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.4 -g -module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -F /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/b/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Botte normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -O -whole-module-optimization @/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.4 -g -module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -F /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/b/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_float-DRT4J7RPINCV33GEC7MFQXL2K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stddef-EROGSXDGP4IFBA07Z35EH9O0U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdarg-1VJC6Q80UANRSJU7W8IVBQWSI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ptrcheck-AC4W88FL6FNO7JF49NW77GQN8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/DeveloperToolsSupport-E0A2ZFV7ARIZH0LJCRL3V300I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdbool-8CE4I5GKYCDY4HG93LD0BGC93.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_SwiftConcurrencyShims-819BK2TCSXIB4HCDDPU11TYK4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_AvailabilityInternal-B7FBJB6ROY68LCC2PK3G35TS1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/SwiftShims-7WLYGMDXHPX5MK0J8VQ6AKDPB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ptrauth-78EWCVG6SZP96VW6HEA8M3FCE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_DarwinFoundation1-DMPFCS9DTA7I2YTBJWQ2P81HC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_DarwinFoundation2-DHI8LBJN2ISHQ3488IDB3HA6K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_limits-E8VJN4UCUA4MI3SDNBFO791SH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_tgmath-EZYS9YYC3USBMDUVQWCWHQIX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdint-5583MWNFXT0QMEUV1F6FQWZN9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/sys_types-E66S7R88K8VV89UM4KUFYYSJA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_intrinsics-BGNN26U02GYIE9520DRB7PSW5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdatomic-2NH0TNI3M8A4MW27MAQC09G4S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_DarwinFoundation3-E0Q24KSIOWLQ31DTG6FF1MV55.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_inttypes-DF7K9Y8ZYJOKW5RWXGC1ZM62J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Darwin-2ZFWAT8AAMDDG4WTUB0O1E3J1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/simd-4TBMXXEFNI6KS98UKL8FK5K2F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ObjectiveC-E2PYGPO3ZJA808B51K6JJB1EW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/MachO-B7F6VXOLCZ0HW2M3D254PS7WR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/os_object-2TGUZP6KPQM0RZJ53ZM9BRRS7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/os_workgroup-AMDR2T3ZFLT4D8CDUT9GG0UL0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Dispatch-2HCXQTR5E3NJY724ZEC4BRF3H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/dnssd-ERIR6EN16R203DVM0CYC099W2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/XPC-EWDJUK3D4UM8ZVR0W9DV1OTMF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreFoundation-7EQHAPQNMUJFA1UAZM7OYG59G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/os-65990B8EDYWQD1FM56PH8EGYJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreGraphics-8YO01FFKD3GGQZCF5GU0Q36NE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Security-AUZKJGS7IYJRUOE43EJ2CWXQ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CFNetwork-5KIOHGBWX1SQD962ZXTBQI1JZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ImageIO-9R41TPSGLG0TQUBJRTIT79DYT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreText-EO3XH20YMRKK85GSDKN2GSDH2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Foundation-CDH979U2MVL6XFMQPNZ8CYVJ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Spatial-991ASXQRYCWP73K8G7K90LCEY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UniformTypeIdentifiers-ARUWRSXK2JUD35J2WVMY969PJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Accessibility-83DVBFOCXTE2VO0P4SSRJLWR2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreTransferable-34TULQK5BQPT2E94IDRVZUBQD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UserNotifications-DIQVDX4EDE0SWXZH1MKU2CSTZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreData-BDPCNLQQ9BLSWUKD31IGYFX2Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/FileProvider-4Y2EK3JD6J6K39XPDS6VPFCVZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/IOSurface-76FJ4MD0VMI77MABQJB1MP3MI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UIUtilities-EJ3IIBI16RAZD6NNUYHJXBSHL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Symbols-AUZN533XOUFD9R88PSMZA6RDR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/OpenGLES-2SRMDXL38D5KKR3L2Y7BZUK8X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Metal-ORUIAUIG9ICG3XU5UK5OQ0MU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Network-8IQE2UK5DGXA6OGAO9PAWFH5K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/DataDetection-445TMMKCNCBDKJ4GHIYTYNVQ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/OSLog-8RKJ64ZNGXEW96Y8AP382ATP4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreVideo-1BL6EJOURJUJWBF9WXP1G3WTG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreImage-BWJH5PZ9AAE7Z3EXVQ9G95YEJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/QuartzCore-D9Y382YNORMNWO5AD7C1JB3DY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/SwiftUICore-851JXL0GY7DS72NNRB89DWKAB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UIKit-8NPDJ39XTQ5LCUOTHVOHRA3DU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/WebKit-8Y3KRZK5AJS4FF9BQY5ZZNJS3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/SwiftUI-DXK44HRUUP0YMI0ACV0KYE59W.pcm
+
+SwiftCompile normal arm64 Compiling\ Botte.swift,\ MiseAJour.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/botte/botte/projet/App/Botte.swift /Users/runner/work/botte/botte/projet/App/MiseAJour.swift /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/WebKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_WebKit_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Darwin-2ZFWAT8AAMDDG4WTUB0O1E3J1.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_DarwinFoundation2-DHI8LBJN2ISHQ3488IDB3HA6K.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/DataDetection-445TMMKCNCBDKJ4GHIYTYNVQ4.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Network-8IQE2UK5DGXA6OGAO9PAWFH5K.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdarg-1VJC6Q80UANRSJU7W8IVBQWSI.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreText-EO3XH20YMRKK85GSDKN2GSDH2.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UniformTypeIdentifiers-ARUWRSXK2JUD35J2WVMY969PJ.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/IOSurface-76FJ4MD0VMI77MABQJB1MP3MI.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/XPC-EWDJUK3D4UM8ZVR0W9DV1OTMF.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/QuartzCore-D9Y382YNORMNWO5AD7C1JB3DY.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ptrauth-78EWCVG6SZP96VW6HEA8M3FCE.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/OpenGLES-2SRMDXL38D5KKR3L2Y7BZUK8X.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Symbols-AUZN533XOUFD9R88PSMZA6RDR.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdatomic-2NH0TNI3M8A4MW27MAQC09G4S.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ptrcheck-AC4W88FL6FNO7JF49NW77GQN8.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/OSLog-8RKJ64ZNGXEW96Y8AP382ATP4.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Dispatch-2HCXQTR5E3NJY724ZEC4BRF3H.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UIKit-8NPDJ39XTQ5LCUOTHVOHRA3DU.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/SwiftUI-DXK44HRUUP0YMI0ACV0KYE59W.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_DarwinFoundation1-DMPFCS9DTA7I2YTBJWQ2P81HC.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UIUtilities-EJ3IIBI16RAZD6NNUYHJXBSHL.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ObjectiveC-E2PYGPO3ZJA808B51K6JJB1EW.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Metal-ORUIAUIG9ICG3XU5UK5OQ0MU.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/dnssd-ERIR6EN16R203DVM0CYC099W2.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_limits-E8VJN4UCUA4MI3SDNBFO791SH.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/UserNotifications-DIQVDX4EDE0SWXZH1MKU2CSTZ.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Foundation-CDH979U2MVL6XFMQPNZ8CYVJ4.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stddef-EROGSXDGP4IFBA07Z35EH9O0U.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreGraphics-8YO01FFKD3GGQZCF5GU0Q36NE.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Accessibility-83DVBFOCXTE2VO0P4SSRJLWR2.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_float-DRT4J7RPINCV33GEC7MFQXL2K.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdint-5583MWNFXT0QMEUV1F6FQWZN9.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/DeveloperToolsSupport-E0A2ZFV7ARIZH0LJCRL3V300I.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_AvailabilityInternal-B7FBJB6ROY68LCC2PK3G35TS1.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CFNetwork-5KIOHGBWX1SQD962ZXTBQI1JZ.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreVideo-1BL6EJOURJUJWBF9WXP1G3WTG.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/os-65990B8EDYWQD1FM56PH8EGYJ.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Spatial-991ASXQRYCWP73K8G7K90LCEY.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_inttypes-DF7K9Y8ZYJOKW5RWXGC1ZM62J.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreFoundation-7EQHAPQNMUJFA1UAZM7OYG59G.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/FileProvider-4Y2EK3JD6J6K39XPDS6VPFCVZ.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/sys_types-E66S7R88K8VV89UM4KUFYYSJA.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_DarwinFoundation3-E0Q24KSIOWLQ31DTG6FF1MV55.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/WebKit-8Y3KRZK5AJS4FF9BQY5ZZNJS3.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/os_object-2TGUZP6KPQM0RZJ53ZM9BRRS7.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/os_workgroup-AMDR2T3ZFLT4D8CDUT9GG0UL0.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/SwiftShims-7WLYGMDXHPX5MK0J8VQ6AKDPB.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/ImageIO-9R41TPSGLG0TQUBJRTIT79DYT.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Security-AUZKJGS7IYJRUOE43EJ2CWXQ7.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/SwiftUICore-851JXL0GY7DS72NNRB89DWKAB.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_stdbool-8CE4I5GKYCDY4HG93LD0BGC93.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreTransferable-34TULQK5BQPT2E94IDRVZUBQD.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_intrinsics-BGNN26U02GYIE9520DRB7PSW5.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/MachO-B7F6VXOLCZ0HW2M3D254PS7WR.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_SwiftConcurrencyShims-819BK2TCSXIB4HCDDPU11TYK4.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/_Builtin_tgmath-EZYS9YYC3USBMDUVQWCWHQIX.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreImage-BWJH5PZ9AAE7Z3EXVQ9G95YEJ.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/CoreData-BDPCNLQQ9BLSWUKD31IGYFX2Q.pcm /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/simd-4TBMXXEFNI6KS98UKL8FK5K2F.pcm /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-dependencies-1.json (in target 'Botte' from project 'Botte')
+CompileSwift normal arm64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+LinkAssetCatalog /Users/runner/work/botte/botte/projet/App/Assets.xcassets (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-linkAssetCatalog --thinned /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app --plist-output /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Assets.car (in target 'Botte' from project 'Botte')
+note: Emplaced /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/AppIcon76x76@2x~ipad.png (in target 'Botte' from project 'Botte')
+note: Emplaced /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/AppIcon60x60@2x.png (in target 'Botte' from project 'Botte')
+
+ProcessInfoPlistFile /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Info.plist /Users/runner/work/botte/botte/projet/Info.plist (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-infoPlistUtility /Users/runner/work/botte/botte/projet/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling Botte.swift, MiseAJour.swift, GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+
+SwiftDriver\ Compilation\ Requirements Botte normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -O -whole-module-optimization @/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.4 -g -module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -F /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/b/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/b/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/Botte-Swift.h /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-Swift.h (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-Swift.h -o /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/DerivedSources/Botte-Swift.h
+
+Copy /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftmodule (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftmodule /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.abi.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.abi.json /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftdoc (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftdoc /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftsourceinfo (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftsourceinfo /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Botte normal (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -F/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos -filelist /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.swiftmodule @/Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte-linker-args.resp -o /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Botte
+
+CopySwiftLibs /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Botte --scan-folder /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Frameworks --scan-folder /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/PlugIns --scan-folder /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/SystemExtensions --scan-folder /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Extensions --platform iphoneos --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name Botte --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.4 --bundle-identifier ca.maxbvc.botte --output /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app --target-triple arm64-apple-ios16.4 --binary-file /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Botte --dependency-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte_dependency_info.dat --stringsdata-file /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftFileList --metadata-file-list /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Objects-normal/arm64/Botte.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-24 23:37:25.583 appintentsmetadataprocessor[2934:13805] Starting appintentsmetadataprocessor export
+2026-12-24 23:37:25.606 appintentsmetadataprocessor[2934:13805] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+GenerateDSYMFile /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app.dSYM /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Botte (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Botte -o /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app.dSYM
+
+AppIntentsSSUTraining (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Info.plist --temp-dir-path /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/ssu --bundle-id ca.maxbvc.botte --product-path /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app --extracted-metadata-path /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Metadata.appintents --metadata-file-list /Users/runner/work/botte/botte/projet/b/Build/Intermediates.noindex/Botte.build/Release-iphoneos/Botte.build/Botte.DependencyMetadataFileList --source-file /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app/Info.plist --archive-ssu-assets
+2026-12-24 23:37:25.659 appintentsnltrainingprocessor[2936:13808] Parsing options for appintentsnltrainingprocessor
+2026-12-24 23:37:25.660 appintentsnltrainingprocessor[2936:13808] Starting AppIntents SSU YAML Generation
+2026-12-24 23:37:25.669 appintentsnltrainingprocessor[2936:13808] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-RegisterExecutionPolicyException /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app
+
+Validate /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-validationUtility /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /usr/bin/touch -c /Users/runner/work/botte/botte/projet/b/Build/Products/Release-iphoneos/Botte.app
+
+** BUILD SUCCEEDED **
+
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project Botte.xcodeproj -scheme Botte -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath s CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphonesimulator26.5
+
+2026-12-24 23:37:29.218 xcodebuild[2945:13847] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Botte' in project 'Botte' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/botte/botte/projet/App/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 0c7e2db522750a9a1b013acff157d9ae
+Build description path: /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/XCBuildData/0c7e2db522750a9a1b013acff157d9ae.xcbuilddata
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/s/Build/Products
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/s/Build/Products
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte-91d79d552b4ec94500bb4b792a6d9206-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte-91d79d552b4ec94500bb4b792a6d9206-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/botte/botte/projet/Botte.xcodeproj
+    builtin-create-build-directory /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_const_extract_protocols.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftConstValuesFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.LinkFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-OutputFileMap.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftConstValuesFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.LinkFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/Entitlements-Simulated.plist (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyStaticMetadataFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyMetadataFileList (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-non-framework-target-headers.hmap (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibPath-normal-x86_64.txt (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibPath-normal-arm64.txt (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibInstallName-normal-x86_64.txt (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibInstallName-normal-arm64.txt (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    write-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /bin/mkdir -p /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app
+
+ProcessProductPackaging "" /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.ca.maxbvc.botte";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent.der (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /usr/bin/derq query -f xml -i /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent.der --raw
+
+Ld /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -install_name @rpath/Botte.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/__preview.dylib
+
+MkDir /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/unthinned (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /bin/mkdir -p /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/unthinned
+
+Ld /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -install_name @rpath/Botte.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+MkDir /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /bin/mkdir -p /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/botte/botte/projet/App/Assets.xcassets (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/botte/botte/projet/App/Assets.xcassets --compile /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.4 --platform iphonesimulator --bundle-identifier ca.maxbvc.botte --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/jeu /Users/runner/work/botte/botte/projet/jeu (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/botte/botte/projet/jeu /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app /Users/runner/work/botte/botte/projet/App/Assets.xcassets (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/botte/botte/projet/App/Assets.xcassets --compile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.4 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned/Assets.car
+
+
+CreateUniversalBinary /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/__preview.dylib normal arm64\ x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/__preview.dylib /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/__preview.dylib
+
+SwiftDriver Botte normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -Onone @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/botte/botte/projet/s/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver Botte normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -Onone @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/botte/botte/projet/s/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ptrcheck-72IQS052FXZ5W28QU6RZUN6ZS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_SwiftConcurrencyShims-2JASEGVAFZ6TCIT6GQBXA7OP2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_float-EP1WXRJ6DEC8F4LJBCJX1HFHM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ptrcheck-51WPCOJZU0TG4J2HJ8UIWSQXO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_float-E2N3W3EKQFFDLZT5BL16ZN2KA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ptrauth-9KJH79XQQ8BB98JUECXYV4HWE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdarg-2JA1M9LEW5JIU1F9SKQ28VXZQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_AvailabilityInternal-5ZS23Y2ZKGDYV38T6WYSV8GB4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdbool-89UHJL77R7XKWAX6NMWW9ZPJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/DeveloperToolsSupport-8976N1TPVFTL994E31OO2YF71.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stddef-5HAHKBNP9E7OLKC7XVN81CIVG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_DarwinFoundation1-45VH42JNKWI4HF37TJ1UF00ND.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/DeveloperToolsSupport-BHALAOXAT1S0HZANF931DBKMB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdbool-A7ZJPEFLPNCT5YPMYC7H3NLR7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/SwiftShims-9930UJB5YG039CXQVZE5DZDZV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stddef-L96O70AAHAA2OMPS42IGNKA9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_limits-AGDFBT65CGQ5AW899QAJU9MWA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_AvailabilityInternal-55N6T4BD341K8FFTBF3HG4OEY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/SwiftShims-COWRISCV1IL6NYEL06MU2E69V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdarg-DRVKZ99O0HE8ECNMTM6KQBLSV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ptrauth-3Y8XKCG4RBEMTQJDLNX9FX4NH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_DarwinFoundation2-1VBSDH6OIY1FKDK34YYZODFML.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_DarwinFoundation1-B7754HWI7H49HES8FF5OJ4IQC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_SwiftConcurrencyShims-XBAOSIXO5PGOH7NAA9E78L0A.pcm
+
+LinkAssetCatalog /Users/runner/work/botte/botte/projet/App/Assets.xcassets (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-linkAssetCatalog --thinned /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app --plist-output /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/AppIcon60x60@2x.png (in target 'Botte' from project 'Botte')
+note: Emplaced /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Assets.car (in target 'Botte' from project 'Botte')
+note: Emplaced /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/AppIcon76x76@2x~ipad.png (in target 'Botte' from project 'Botte')
+
+ProcessInfoPlistFile /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Info.plist /Users/runner/work/botte/botte/projet/Info.plist (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-infoPlistUtility /Users/runner/work/botte/botte/projet/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/assetcatalog_generated_info.plist -o /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_DarwinFoundation2-BVKOO53VHABB2BH8PQTD40TFC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_limits-7571YN68SLRGUB3C7MIDTXEJT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_tgmath-DUVKZNPDRS1BWHTT4DSBMQP7R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/sys_types-729YT7GZX9XOIRH649HV2G61K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdint-D5O4NQVJ1Y0QJXZQEFOY8M8HS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/sys_types-598TI8QF3TN6IG5UHJCYDA3V0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdint-C6878XHMOIS09MK5WAN2UBVY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_tgmath-4EO6T36QEOX2B3OAKD6PT3MSN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdatomic-81WYMB5QUHNO1SKAWBBXHDUZ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_DarwinFoundation3-2FN8TMKNQXTNRR45KWJ3901Z7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_intrinsics-2F9C3HKXZY0QTBHMCIQHZ8UZU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_stdatomic-16XSBKC03XAJN67GN2OALNZOT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_DarwinFoundation3-CG7Q8FL87ZHOBZESVX0EB5VRK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_inttypes-206VFNHA5RONUPQDHPX6FJ5RE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_inttypes-D16FGMKPICW0HOR0BQMRZ5E9X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/_Builtin_intrinsics-EBKX7FTXCWJSDJ7GWWXTONTUL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Darwin-2G7FPU6ECK1P5RIM73HGYSNXV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Darwin-E40CGHNYSTFLNDSJ884NF5FUG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/simd-THBCV5IQEN6HD6FQ9O818S4K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ObjectiveC-A5EJ4HDN9RCP1H84HNSXMCFPO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/MachO-DHVN3RVKBE6K9X7A5750RKXRN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/MachO-FSD21VXIKG7LEMA3SRHHB35D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ObjectiveC-APTPFWURNW9CL1EQ34OC4KZO6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/os_object-4Q795J4ZZUAVWRJY85D1BKOSU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/os_object-73EDJQ2389SBDBISAICPKIYF1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/os_workgroup-2CFAZN2IFR50G87V0RT3SW2J7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/os_workgroup-6L3SPGLLGXSPYTVAMMSYNLPTG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Dispatch-D2JMSTWMNZTBMKG039YO880BK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Dispatch-CGSCTO2WWTM2HCWNPHAZ5J1VB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/simd-9C8583YPYDREMK16IWT3UEPFZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/XPC-3CC3MER81YV5PO0XBF5O5D4KT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/dnssd-702ASFSTI0XUJCAM86C2IX163.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/dnssd-7FWYVRKLNO0O3J41OPDV3C088.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/os-2JR48BYZ01AG9WK4UXZ6U52A1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreFoundation-AT8WQQPBXFY36AEB9T2Q3TM7I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/XPC-C0EK5EYTEV24YDLUHKDVUQXS9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreFoundation-8FB7CZB38O1KMDU1SZN7F4564.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/os-2A7GKJ3CSQUHIGXDWWIT1XY0H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreGraphics-CPIJ1GQCKUBPL7EVHDNAA3ZOK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Spatial-CWT250B3OJKZRRIYJV38101FX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CFNetwork-72398T7AQ5RKCQGO73SBOU77I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CFNetwork-1CG67CGO0KBBWHOB5LUCTVAPK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreGraphics-5FLMBQIP1GJGD0ZIISC9WUN06.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreText-1GWZAFD7JFPHRTOJ2WNE194ZL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ImageIO-8VW7P4UNPETLRWZLCG2LANZ3O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/ImageIO-E6913G4IDEXOVQMRREJRVUVH6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreText-43YXLPI24XWWOYYUTF69ZQC3T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Security-5BIOX76IQ1W8STJQOMSWD9F69.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Security-7HR4X13PVSLCJ21GXDBV5XNB3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Spatial-6GAOHE98ELTJM3TCT8RCPYQGN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Foundation-A49TIKU1AQ2QOFIZVSUTN4RFR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Foundation-CD3GVEOW0AAASC3CEO840FUT2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Symbols-1IIRPIKPS5T0ASFL6YDTB6G5K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/DataDetection-4ZRYS7TGQ6FD1BV924RGRRTRW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Network-AKTAPCF2993C9FK6HV2TVGIEM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/OSLog-E8V6CF2FJSMEMEOB95CDSQQT2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreData-PC0O2O6U5GLAIP4D8QAO3X3R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/IOSurface-DDHV5E05W1SWEDM5MHIANNC0H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/DataDetection-88HUXEWLT5S3AKXQ71MP3398V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UniformTypeIdentifiers-9QIRTU55YNKOV4S24EHPMMDYI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreTransferable-F3LIN4NCKF17DDEOSG18IY7GG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/OSLog-72WVLDL8OB8LRQX0LTEQ77URT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Metal-EDOJMFIOQZB4WK8NUB8WKY7ZT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Accessibility-1B59VTAFNU559B6G4FATWQPO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/FileProvider-1LXJ9SIQ5H19AXFFW7X0R99IU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UniformTypeIdentifiers-97EWLHGGNCCW4ZBHS0MS61RT4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/OpenGLES-3HFHIVR4WP3O19WUMM8MAHLJN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/FileProvider-7NT2HECE1DOI8H3U1RY1SE9N9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UserNotifications-F3Y6KVO5A9KBM97OO7Z5O069K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Network-A709IUVXA4AOBWX3BLFYDV73M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UserNotifications-9PNEVPXUABSCDTCCLVXJ2FU5M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Symbols-8MQCCGINVCU0UV9MBOQG4IE3B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Accessibility-DZPXZ6FQ9QCPN03GVOPNRAUK4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/OpenGLES-55JXPUIPYFCUM9UM85IQBVGZK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/IOSurface-7NQBBOTH1DVHKRPPXNPOPUAHZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreTransferable-4FMCA32EMEC1CNBEGQL35TYSG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreData-DCIV2CGUHPTHXE6KGV8J3XGMQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UIUtilities-E70SXJMMAYT3M5HNLBSRS2ZYQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UIUtilities-3JC66OYOFJ1MBHA6LP2OMWZ5I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Metal-766Q1LWVVR1M9U077CTA7AM9W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreVideo-3HDYK8G5XTBIXOKEXCYIPVSAF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/QuartzCore-BG9CZKN93CJAF8POU61Z1F8IG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreImage-25LLFLFI9QOJ2BKIAEWSIA1VH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreVideo-77K4OG1BXON26M9O77V3F19KM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/SwiftUICore-BV2X235LS0Q97PAK1PIPBIDLF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UIKit-4990RC4JR2NGTESPYM5Z8P3D9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/CoreImage-1XDAIY7EXMRMSKC3MW8R4SKLL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/QuartzCore-68L50T5P7CU0TNIHFPVGBP8F2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/SwiftUICore-DBXKU0UOWMHBXZE4XCGL5KHWQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/UIKit-6Y0LGQFCGHIUTO917HVIF40I0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/SwiftUI-CMC0RJAEATR64ZOFWX8JACJLK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/WebKit-8HY78TMLB9EHGY0LEYDLB4Y51.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Botte (in target 'Botte' from project 'Botte')
+
+EmitSwiftModule normal x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftCompile normal x86_64 Compiling\ MiseAJour.swift /Users/runner/work/botte/botte/projet/App/MiseAJour.swift (in target 'Botte' from project 'Botte')
+SwiftCompile normal x86_64 /Users/runner/work/botte/botte/projet/App/MiseAJour.swift (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftCompile normal x86_64 Compiling\ GeneratedAssetSymbols.swift /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+SwiftCompile normal x86_64 /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftCompile normal x86_64 Compiling\ Botte.swift /Users/runner/work/botte/botte/projet/App/Botte.swift (in target 'Botte' from project 'Botte')
+SwiftCompile normal x86_64 /Users/runner/work/botte/botte/projet/App/Botte.swift (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/WebKit-6V2BQM9BV4O8TKQIQLFZ0H886.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Botte (in target 'Botte' from project 'Botte')
+
+SwiftDriver\ Compilation\ Requirements Botte normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -Onone @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/botte/botte/projet/s/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/SwiftUI-DAFGA324LZHU89EYI7CWO5U31.pcm
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftmodule (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftmodule /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftdoc (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftdoc /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.abi.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.abi.json /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftsourceinfo (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftsourceinfo /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Botte (in target 'Botte' from project 'Botte')
+
+EmitSwiftModule normal arm64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftCompile normal arm64 Compiling\ GeneratedAssetSymbols.swift /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+SwiftCompile normal arm64 /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Botte (in target 'Botte' from project 'Botte')
+
+SwiftDriver\ Compilation\ Requirements Botte normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -Onone @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/botte/botte/projet/s/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling MiseAJour.swift (in target 'Botte' from project 'Botte')
+
+SwiftCompile normal arm64 Compiling\ Botte.swift /Users/runner/work/botte/botte/projet/App/Botte.swift (in target 'Botte' from project 'Botte')
+
+SwiftCompile normal arm64 /Users/runner/work/botte/botte/projet/App/Botte.swift (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/Botte-Swift.h /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-Swift.h /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-Swift.h (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-Swift.h -arch x86_64 /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-Swift.h -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/Botte-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftmodule (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftmodule /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftdoc (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftdoc /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.abi.json (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.abi.json /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftsourceinfo (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftsourceinfo /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ MiseAJour.swift /Users/runner/work/botte/botte/projet/App/MiseAJour.swift (in target 'Botte' from project 'Botte')
+
+SwiftCompile normal arm64 /Users/runner/work/botte/botte/projet/App/MiseAJour.swift (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Botte.swift (in target 'Botte' from project 'Botte')
+
+SwiftDriver\ Compilation Botte normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -Onone @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.4-simulator -g -module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/botte/botte/projet/s/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte.debug.dylib normal x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.LinkFileList -install_name @rpath/Botte.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.swiftmodule @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte.debug.dylib
+
+SwiftDriverJobDiscovery normal arm64 Compiling MiseAJour.swift (in target 'Botte' from project 'Botte')
+
+ConstructStubExecutorLinkFileList /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-ExecutorLinkFileList-normal-x86_64.txt (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    construct-stub-executor-link-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Botte' from project 'Botte')
+
+Ld /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte normal x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent.der /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte
+
+SwiftDriverJobDiscovery normal arm64 Compiling Botte.swift (in target 'Botte' from project 'Botte')
+
+SwiftDriverJobDiscovery normal arm64 Compiling GeneratedAssetSymbols.swift (in target 'Botte' from project 'Botte')
+
+SwiftDriver\ Compilation Botte normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Botte -Onone @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.4-simulator -g -module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/botte/botte/projet/s/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/botte/botte/projet/s/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/botte/botte/projet/s/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-generated-files.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-own-target-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-project-headers.hmap -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-Swift.h -working-directory /Users/runner/work/botte/botte/projet -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte.debug.dylib normal arm64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.LinkFileList -install_name @rpath/Botte.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.swiftmodule @/Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte.debug.dylib
+
+CreateUniversalBinary /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte.debug.dylib normal arm64\ x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte.debug.dylib /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte.debug.dylib -output /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-ExecutorLinkFileList-normal-arm64.txt (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    construct-stub-executor-link-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Botte' from project 'Botte')
+
+Ld /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte normal arm64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.4-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -F/Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.app-Simulated.xcent.der /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte
+
+CreateUniversalBinary /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte normal arm64\ x86_64 (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Binary/Botte /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Binary/Botte -output /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte
+
+CopySwiftLibs /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte.debug.dylib --scan-folder /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Frameworks --scan-folder /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/PlugIns --scan-folder /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/SystemExtensions --scan-folder /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+ExtractAppIntentsMetadata (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name Botte --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.4 --bundle-identifier ca.maxbvc.botte --output /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app --target-triple arm64-apple-ios16.4-simulator --target-triple x86_64-apple-ios16.4-simulator --binary-file /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte --dependency-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte_dependency_info.dat --dependency-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte_dependency_info.dat --stringsdata-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftFileList --source-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftFileList --metadata-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/arm64/Botte.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Objects-normal/x86_64/Botte.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-24 23:37:50.707 appintentsmetadataprocessor[3615:15568] Starting appintentsmetadataprocessor export
+2026-12-24 23:37:50.711 appintentsmetadataprocessor[3615:15568] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Info.plist --temp-dir-path /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/ssu --bundle-id ca.maxbvc.botte --product-path /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app --extracted-metadata-path /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Metadata.appintents --metadata-file-list /Users/runner/work/botte/botte/projet/s/Build/Intermediates.noindex/Botte.build/Debug-iphonesimulator/Botte.build/Botte.DependencyMetadataFileList --source-file /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Info.plist --archive-ssu-assets
+2026-12-24 23:37:50.746 appintentsnltrainingprocessor[3616:15569] Parsing options for appintentsnltrainingprocessor
+2026-12-24 23:37:50.747 appintentsnltrainingprocessor[3616:15569] Starting AppIntents SSU YAML Generation
+2026-12-24 23:37:50.747 appintentsnltrainingprocessor[3616:15569] No AppShortcuts found - Skipping.
+
+CodeSign /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte.debug.dylib (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/Botte.debug.dylib
+
+CodeSign /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/__preview.dylib (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app/__preview.dylib
+
+CodeSign /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app
+
+RegisterExecutionPolicyException /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-RegisterExecutionPolicyException /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app
+
+Validate /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    builtin-validationUtility /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app (in target 'Botte' from project 'Botte')
+    cd /Users/runner/work/botte/botte/projet
+    /usr/bin/touch -c /Users/runner/work/botte/botte/projet/s/Build/Products/Debug-iphonesimulator/Botte.app
+
+** BUILD SUCCEEDED **
+
